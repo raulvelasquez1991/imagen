@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>prueba</title>
+    <style>
+      .titulo {
+        color: rgb(241, 18, 55);
+        font-size: 24px;
+      }
+      .texto {
+        color: gray;
+        font-family: Arial;
+      }
+      #especial {
+        color: red;
+        font-weight: bold;
+      }
+      #encabezado {
+        background-color: rgb(13, 178, 233);
+      }
+      .contenedor {
+        text-align: center; /* Centra contenido inline horizontalmente */
+        border: 1px solid #ccc;
+        padding: 20px;
+        width: 300px;
+        margin: 30px auto; /* Centra el div en la página */
+        background-color: #f9f9f9;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      }
+      .contenedor img {
+        display: inline-block; /* Hace que la imagen sea inline para heredar text-align */
+        max-width: 100%;
+        height: auto;
+        border-radius: 6px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+      }
+      .descripcion {
+        margin-top: 10px;
+        font-size: 1rem;
+        color: #333;
+        font-family: Arial, sans-serif;
+      }
+    </style>
+  </head>
+
+  <body>
+    <head>
+      <h1>PRUEBAS</h1>
+    </head>
+    <article>
+      <div id="encabezado">
+        <h1 class="titulo">Bienvenidos</h1>
+      </div>
+      <div class="contenido">
+        <p class="texto">
+          este es un parrafo con estilo de clase Lorem ipsum dolor sit amet
+          consectetur adipisicing elit. Asperiores expedita, rem iusto alias
+          excepturi mollitia a, et pariatur autem officiis quasi? Deserunt,
+          officiis sit? Praesentium earum totam voluptate fugiat rem?
+        </p>
+        <p class="texto" id="especial">este parrafo tiene clase</p>
+      </div>
+      <h2 class="titulo">centrar imagen</h2>
+      <div class="contenedor">
+        <img src="img/imagen.jpg" alt="Imagen descriptiva" />
+        <p class="descripcion">
+          Esta es la descripción centrada debajo de la imagen.
+        </p>
+      </div>
+    </article>
+  </body>
+</html>
